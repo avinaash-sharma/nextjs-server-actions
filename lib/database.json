@@ -1,0 +1,62 @@
+{
+  "1": {
+    "id": "1",
+    "name": "Fix NextJS Routing bug",
+    "status": "open",
+    "type": "bug"
+  },
+  "2": {
+    "id": "2",
+    "name": "Fix Typescript bug",
+    "status": "open",
+    "type": "bug"
+  },
+  "3": {
+    "id": "3",
+    "name": "Fix Tailwind bug",
+    "status": "open",
+    "type": "bug"
+  },
+  "4": {
+    "id": "4",
+    "name": "Add Search Functionality",
+    "status": "open",
+    "type": "feature"
+  },
+  "5": {
+    "id": "5",
+    "name": "Add Pagination",
+    "status": "open",
+    "type": "feature"
+  },
+  "6": {
+    "id": "6",
+    "name": "Add Sorting",
+    "status": "open",
+    "type": "feature"
+  },
+  "7": {
+    "id": "7",
+    "name": "Fix Filtering",
+    "status": "open",
+    "type": "bug"
+  },
+  "8": {
+    "id": "8",
+    "name": "Add Filtering",
+    "status": "open",
+    "type": "feature"
+  },
+  "9": {
+    "id": 9,
+    "name": "Fix the Javascript ESLint Issue",
+    "type": "Bug",
+    "status": "open"
+  },
+  "10": {
+    "id": 10,
+    "name": "this is from the server action!",
+    "type": "feature",
+    "status": "open"
+  }
+}
